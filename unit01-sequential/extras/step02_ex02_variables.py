@@ -1,6 +1,9 @@
 name = "Thistle"
 age = 1000
-height = 130
-is_wizzard = True
+height_cm = 130
+is_wizard = True
 
-print(name, age, height, is_wizzard)
+print("Name:", name, type(name))
+print("Age:", age, type(age))
+print("Height:", height_cm, type(height_cm))
+print("Is a wizard:", is_wizard, type(is_wizard))
