@@ -1,12 +1,20 @@
-age = 1000
-height = 1.30
+# Integer: no decimal part
+print(42, type(42), sep=" = ")
 
-print("Age:", age)
-print(type(age))
+# Float: the decimal point makes it a float
+print(3.14, type(3.14), sep=" = ")
 
-print("Height:", height)
-print(type(height))
+# String: digits inside quotes are text
+print('"42"', type("42"), sep=" = ")
 
-average = (age + height) / 2
-print("Average:", average)
-print(type(average))
+# Boolean: only True or False 
+print(True, type(True), sep=" = ")
+
+# Hexadecimal literal: still an int, printed in decimal
+print(0xFF, "(0xFF)", type(0xFF), sep=" = ")
+
+#  Binary literal: still an int, printed in decimal 
+print(0b11000000, "(0b11000000)", type(0b11000000), sep=" = ")
+
+# Scientific notation: always a float
+print(1e3, "(1e3)", type(1e3), sep=" = ")
