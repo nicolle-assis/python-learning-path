@@ -1,9 +1,9 @@
-name = "Thistle"
-age = 1000
-height_cm = 130
-is_wizard = True
+hostname = "Server1"
+ip_address = 19216801
+vlan_id = 32, 71, 88, 89, 97
+is_up = True
 
-print("Name:", name, type(name))
-print("Age:", age, type(age))
-print("Height:", height_cm, type(height_cm))
-print("Is a wizard:", is_wizard, type(is_wizard))
+print("Host name:", "Server1", type(hostname))
+print("Ip address:", "192.168.0.1", type(ip_address))
+print("VLAN ID:", "32, 71, 88, 89, 97", type(vlan_id))
+print("Is up:", True, type(is_up))
