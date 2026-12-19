@@ -1,21 +1,23 @@
 john_apples = 3
 mary_apples = 5
 adam_apples = 6
-total_people = 3 #número de pessoas
+total_people = 3  # number of people
 
 print(john_apples, mary_apples, adam_apples, sep=", ")
 
-total_apples = john_apples + mary_apples + adam_apples # calcula o total de maçãs
-print("Total de maçãs:", total_apples)
+total_apples = john_apples + mary_apples + adam_apples  # total of apples
+print("Total apples:", total_apples)
 
-apple_divi = total_apples // total_people # dividi corretamente o total de pessoas para cada
-print("maças divididas:", apple_divi)
+apples_per_person = total_apples // total_people  # whole apples for each
+print("Apples per person:", apples_per_person)
 
-#apples_rest = total_apples % total_peoples # maças que sobraram após a divisão
-#print("Maçãs que sobraram:" + apples_rest)
-#TypeError: can only concatenate str (not "int") to str
-# esse erro aparece por o sinal de + só funciona para juntar dois textos ou somar dois números
-#para corrigir troque '+' por ',' (sinal de mais por sinal de vírgula)
+# Experiment: joining text and a number with +
+# leftover_apples = total_apples % total_people
+# print("Leftover apples: " + leftover_apples)
+# TypeError: can only concatenate str (not "int") to str
+# The + only joins two texts (or adds two numbers).
+# Fix 1: use a comma. Fix 2: convert the number with str().
 
-apples_rest = total_apples % total_people
-print("Maças que sobraram:", apples_rest)
+leftover_apples = total_apples % total_people  # apples left after dividing
+print("Leftover apples:", leftover_apples)
+print("Leftover apples: " + str(leftover_apples))
