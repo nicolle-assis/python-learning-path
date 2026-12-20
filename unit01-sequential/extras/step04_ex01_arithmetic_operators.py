@@ -1,11 +1,11 @@
-total_records = 137
-records_per_page = 10
+# Exponentiation
+print(2 ** 2)    # 4
+print(5 ** 2)    # 25
 
-full_pages = total_records // records_per_page
-print("Full pages:", full_pages) 
+# Bitwise XOR, not a power operator
+print(5 ^ 2)     # 7
 
-remaining_records = total_records % records_per_page
-print("Remaining records:", remaining_records)
-
-number = 15
-print("Remainder of numbers divided by 2:", number % 2)
+# Operator precedence
+print(2 + 3 * 4)      # 14
+print((2 + 3) * 4)    # 20
+print(2 * 3 ** 2)     # 18
